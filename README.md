@@ -19,7 +19,7 @@ All projects: [ardakadir.dev/en/work](https://ardakadir.dev/en/work)
 
 ## Recent writing
 
-- [Protecting an Admin Panel with Cloudflare Access](https://ardakadir.dev/en/blog/protecting-admin-panel-with-cloudflare-access)
+- [Structured Data for a Personal Site: One Identity for Google](https://ardakadir.dev/en/blog/structured-data-for-a-personal-site-json-ld)
 - [Free, Encrypted Offsite Backups to Cloudflare Workers KV](https://ardakadir.dev/en/blog/free-encrypted-offsite-backups-cloudflare-workers-kv)
 - [From a Label Photo to a Live Listing: Automating Marketplace Listings with AI](https://ardakadir.dev/en/blog/label-photo-to-marketplace-listing-ai-automation)
 - [Running Multiple Projects in Isolation on One VPS](https://ardakadir.dev/en/blog/running-multiple-projects-in-isolation-on-one-vps)
